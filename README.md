@@ -1,15 +1,13 @@
-# Dental Clinic Appointment Management System
+# Dental Clinic Appointment Management System - Contingency Plan for Urgent Extraction Patients
 
-## Academic Documentation — Contingency Plan for Urgent Extraction Patients
+## Academic Documentation
 
 ---
-
-## University Activity Summary
 
 The assignment requires emulating a dental clinic that implements a contingency plan for patients with pending urgent extraction appointments. The program must:
 
 1. Generate a prioritized patient stack (Pila) containing only urgent extraction patients, ordered by nearest date. With the teacher the agreement is that this part will be developed with a special queue that contains the urgent patients that need extractions.
-2. Produce a report from that special queue so the clinic can call and attend patients with priority.
+2. Produce a report from that special queue so the clinic can call and attend patients with priority sorted by the date (starting in the nearest).
 3. Manage the daily general agenda through an attendance queue (Cola), attending patients in strict date order.
 
 ---
@@ -65,7 +63,7 @@ def call_next_patient(urgent_list, data):
 
 ---
 
-### Requirement 2 — The stack is ordered from nearest to furthest date
+### Requirement 2 — The list is ordered from nearest to furthest date
 
 **Solved by:** `sort_by_date(data)` in `utils.py`
 
