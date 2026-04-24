@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Jorge",
+    "id_patient": 10236849,
+    "mobile": 3206949836,
+    "type_of_patient": "Private Pay",
+    "type_of_care": "Extractions",
+    "quantity_of_care": 5,
+    "priority": "urgent",
+    "date": "2026/4/25/16:0",
+    "total_price": 580000
+  },
+  {
+    "name": "Mariela",
+    "id_patient": 30288779,
+    "mobile": 3206949836,
+    "type_of_patient": "Private Pay",
+    "type_of_care": "Extractions",
+    "quantity_of_care": 10,
+    "priority": "urgent",
+    "date": "2026/4/27/8:0",
+    "total_price": 1080000
+  },
+  {
+    "name": "David",
+    "id_patient": 1053792012,
+    "mobile": 3206996559,
+    "type_of_patient": "Private Pay",
+    "type_of_care": "Extractions",
+    "quantity_of_care": 1,
+    "priority": "urgent",
+    "date": "2026/5/10/10:30",
+    "total_price": 180000
+  },
+  {
+    "name": "Ricardo",
+    "id_patient": 102030,
+    "mobile": 3104374619,
+    "type_of_patient": "Private Pay",
+    "type_of_care": "Cleaning",
+    "quantity_of_care": 1,
+    "priority": "normal",
+    "date": "2026/7/10/10:10",
+    "total_price": 140000
+  }
+]
